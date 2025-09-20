@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Weather App</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/css/bootstrap.min.css"
+            integrity="sha512-Ez0cGzNzHR1tYAv56860NLspgUGuQw16GiOOp/I2LuTmpSK9xDXlgJz3XN4cnpXWDmkNBKXR/VDMTCnAaEooxA=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <main>
+            <div class="container weather-card">
+                <div class="row h-100">
+                    <div class="col-lg-8">
+                        <div class="location-date d-flex justify-content-around pt-3">
+                            <span id="city-name">Loading...</span>
+                            <span id="date-span"></span>
+                        </div>
+                        <div
+                            class="user-city-weather d-flex flex-column align-items-center justify-content-center h-100">
+                            <span class="number">20°C</span> <span class="state">Cloudy</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <aside
+                            class="d-flex flex-column justify-content-around align-items-center h-100">
+                            <h2 id="greeting">Good Morning</h2>
+                            <form id="search-form" class="d-flex justify-content-center w-100">
+                                <input
+                                    type="text"
+                                    id="search-input"
+                                    class="form-control w-75 me-1"
+                                    placeholder="Enter city name"
+                                    aria-label="City name" />
+                                <button type="submit" class="btn btn-primary">Search</button>
+                            </form>
+                            <span id="time-span"></span>
+                            <span>Hourly Forecast</span>
+                            <div class="hourly-forecast d-flex flex-wrap"></div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/js/bootstrap.min.js"
+            integrity="sha512-EKWWs1ZcA2ZY9lbLISPz8aGR2+L7JVYqBAYTq5AXgBkSjRSuQEGqWx8R1zAX16KdXPaCjOCaKE8MCpU0wcHlHA=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"></script>
+        <script src="index.js"></script>
+    </body>
+</html>
